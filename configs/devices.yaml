@@ -27,7 +27,7 @@ devices:
     # Downtime: computer shuts down immediately if cron runs during this window.
     # Uses 24-hour format. Crossing midnight is supported (start > end).
     downtime_hours:
-      start: 15
+      start: 18
       end: 8
 
     # Hostnames to block. The enforcer also adds www.; it does not wildcard subdomains.
